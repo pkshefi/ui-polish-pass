@@ -1,7 +1,7 @@
 ---
 name: ui-polish-pass
-description: Run a structured two-phase visual audit across any codebase, then apply approved fixes. Style only, never logic. Use for design consistency, spacing, typography, color contrast, motion, and hover state reviews.
-argument-hint: [project path or name]
+description: "Run a structured two-phase visual audit across any codebase, then apply approved fixes. Style only, never logic. Use for design consistency, spacing, typography, color contrast, motion, and hover state reviews."
+argument-hint: "[project path or name]"
 ---
 
 # UI Polish Pass
